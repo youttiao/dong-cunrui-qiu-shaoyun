@@ -29,8 +29,9 @@
 | [xiaoxiang.md](xiaoxiang.md) | 两个人的肖像，哪张能用 |
 | [zhengyi.md](zhengyi.md) | 口号、托举、妻子、燃烧时长，争议放在一起 |
 | [vr.md](vr.md) | 如果要做 VR，镜头按什么顺序 |
+| [tuwen.md](tuwen.md) | 图从哪进：示意图、地点、肖像、衣着 |
 | [chuchu.md](chuchu.md) | 每一条链接：打开过、只见过摘要，还是没打开 |
 
 ## 怎么读
 
-做碉堡，只看 [dong/diaobao.md](dong/diaobao.md)。给人看人物，从两份生平看起。发现和课文不一样，先看 [zhengyi.md](zhengyi.md)，不要先改课文。
+做碉堡，只看 [dong/diaobao.md](dong/diaobao.md)。给人看人物，从两份生平看起。发现和课文不一样，先看 [zhengyi.md](zhengyi.md)，不要先改课文。看图从 [tuwen.md](tuwen.md) 进。

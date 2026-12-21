@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 680 420" role="img">
+<title>隆化桥堡剖面示意图</title>
+<desc>2003年仿建尺寸加上口述：梁底2.2米，人举手才能把布包抵住梁底。不是原堡实测。</desc>
+<rect width="680" height="420" fill="#f4f1ea"/>
+<text x="24" y="32" font-family="sans-serif" font-size="16" fill="#1c1915">桥堡剖面示意图，不是原堡实测</text>
+<text x="24" y="52" font-family="sans-serif" font-size="12" fill="#5c564c">尺寸来自 2003 年陵园仿建。人高 1.68 米是「个子不高」的工作值。</text>
+<rect x="70" y="78" width="250" height="36" fill="#8a8175"/>
+<rect x="78" y="86" width="18" height="10" fill="#1c1915"/>
+<rect x="110" y="86" width="18" height="10" fill="#1c1915"/>
+<rect x="250" y="86" width="18" height="10" fill="#1c1915"/>
+<text x="195" y="128" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a342c">砖碉堡，射孔朝北、东、西</text>
+<rect x="90" y="168" width="28" height="150" fill="#6e655c"/>
+<rect x="150" y="168" width="28" height="150" fill="#6e655c"/>
+<rect x="210" y="168" width="28" height="150" fill="#6e655c"/>
+<rect x="270" y="168" width="28" height="150" fill="#6e655c"/>
+<text x="195" y="336" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a342c">四根木梁，仿建是水泥仿松木</text>
+<path d="M40 318 L330 318 L360 360 L20 360 Z" fill="#c4b8a4"/>
+<text x="180" y="348" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a342c">干河床</text>
+<line x1="360" y1="168" x2="400" y2="168" stroke="#1c1915" stroke-width="1"/>
+<line x1="360" y1="318" x2="400" y2="318" stroke="#1c1915" stroke-width="1"/>
+<line x1="380" y1="168" x2="380" y2="318" stroke="#1c1915" stroke-width="1"/>
+<text x="408" y="248" font-family="sans-serif" font-size="13" fill="#1c1915">梁底净高 2.2 米</text>
+<rect x="430" y="200" width="22" height="118" fill="#243044"/>
+<circle cx="441" cy="192" r="10" fill="#243044"/>
+<rect x="448" y="214" width="36" height="22" fill="#6b2d1a"/>
+<text x="500" y="210" font-family="sans-serif" font-size="12" fill="#1c1915">左手托布包</text>
+<text x="500" y="228" font-family="sans-serif" font-size="12" fill="#1c1915">抵住梁底</text>
+<text x="430" y="348" font-family="sans-serif" font-size="12" fill="#5c564c">工作身高 1.68 米。举手才够到 2.2 米。</text>
+<text x="24" y="392" font-family="sans-serif" font-size="12" fill="#5c564c">北半截后来被炸塌。桥台在口述里是滑的，包放不住。这张图不表示射孔个数。</text>
+</svg>

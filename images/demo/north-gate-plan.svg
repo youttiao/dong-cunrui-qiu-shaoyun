@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 680 420" role="img">
+<title>隆化中学北门平面示意图</title>
+<desc>北在上。交通壕在北，桥堡跨旱河，东北角炮楼在东。距离是口述目测，不是测绘。</desc>
+<rect width="680" height="420" fill="#f4f1ea"/>
+<text x="24" y="30" font-family="sans-serif" font-size="16" fill="#1c1915">北门平面示意图，北在上</text>
+<text x="24" y="50" font-family="sans-serif" font-size="12" fill="#5c564c">河宽二三十米是程抟九的目测。15.2 米只是桥的仿建跨度，不是整条旱河。</text>
+<rect x="250" y="70" width="150" height="28" fill="#1f6f5b"/>
+<text x="325" y="88" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f4f1ea">交通壕</text>
+<rect x="80" y="120" width="420" height="70" fill="none" stroke="#8a8175" stroke-dasharray="4 3"/>
+<text x="290" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5c564c">近百米，没有掩体</text>
+<rect x="60" y="210" width="500" height="52" fill="#8eb4c8"/>
+<text x="120" y="240" font-family="sans-serif" font-size="12" fill="#1c3340">旱河</text>
+<rect x="300" y="196" width="28" height="80" fill="#6e655c"/>
+<rect x="286" y="214" width="56" height="28" fill="#8a3b24"/>
+<text x="248" y="206" font-family="sans-serif" font-size="12" fill="#1c1915">桥堡</text>
+<rect x="60" y="280" width="400" height="32" fill="#8a8175"/>
+<text x="220" y="300" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f4f1ea">中学北墙、北门</text>
+<rect x="470" y="262" width="56" height="50" fill="#8a3b24"/>
+<text x="498" y="290" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f4f1ea">炮楼</text>
+<path d="M314 214 L360 150" fill="none" stroke="#8a3b24" stroke-width="1.5"/>
+<path d="M498 262 L380 145" fill="none" stroke="#8a3b24" stroke-width="1.5"/>
+<text x="24" y="360" font-family="sans-serif" font-size="12" fill="#5c564c">两道火力交叉封住空地。程说他在东北角这一侧，向西约八九十米看见桥堡。</text>
+<text x="24" y="382" font-family="sans-serif" font-size="12" fill="#5c564c">仿建另有一座带党徽的桥头堡。不要把它焊到这座桥上，除非画面标明是 2003 年纪念地。</text>
+<text x="24" y="404" font-family="sans-serif" font-size="12" fill="#5c564c">牺牲地 OSM：41.3196267, 117.7215514。陵园点在东北，直线约 384 米。不是围栏测绘。</text>
+</svg>
